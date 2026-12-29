@@ -1,0 +1,6 @@
+# Never publish save files: they contain account information
+*.zip
+*.tmp
+sdimg_*
+
+__pycache__/
